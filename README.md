@@ -22,11 +22,9 @@ scoping, proof-of-concepts, enterprise pilots and deployment.
 Python · SQL · FastAPI · REST APIs · LangChain · RAG · Pinecone · Docker ·
 Azure · GitHub Actions · OAuth 2.0 / JWT · Pytest
 
-## More of my work
-https://github.com/ruttvajrk
 
 ## Contact
-ruttvajk28@gmail.com · LinkedIn: <your correct link>
+ruttvajk28@gmail.com
 
 <!--
 **ruttvajkhodaskar/ruttvajkhodaskar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
